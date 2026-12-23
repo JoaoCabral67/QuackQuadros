@@ -1,0 +1,6 @@
+SITE QUACK QUADROS
+Passos: 1) COMO-CONFIGURAR-SUPABASE.txt  2) js/dados.js (WhatsApp, Instagram, frete)  3) publicar.
+Obras: cadastradas pelo painel admin.html (não precisam mais ser escritas no código).
+Texto do "Sobre": sobre.html. Cores: topo de css/estilo.css. Patinho: função pato() em js/script.js.
+Publicar de graça: GitHub Pages, Netlify ou Cloudflare Pages. Depois aponte quackquadros.com.br para ele.
+Mascote: função pato() em js/script.js; imagem final em ATELIE.mascote (js/dados.js). Instagram: ATELIE.instagram.
