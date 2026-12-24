@@ -1,7 +1,7 @@
 // DADOS DO ATELIÊ – troque pelos dados reais
 const ATELIE = {
   nome: "Quack Quadros",
-  whatsapp: "5588992595661",   // 55 + DDD + número, sem espaços
+  whatsapp: "5588994499204",   // 55 + DDD + número, sem espaços
   instagram: "quack_quadros",   // só o nome do perfil, sem @
   mascote: "fotos/mascote.png"  // imagem do mascote; vazio = patinho provisório (desenho no script.js)
 };
